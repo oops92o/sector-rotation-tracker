@@ -19,13 +19,15 @@ sec.json
   failed[]: 못 받은 종목과 오류 한 줄
 """
 import json
+import os
 import time
 from datetime import date, datetime, timedelta, timezone
 
 import requests
 
 TICKERS = ["DCTH", "ZETA", "PAYS"]
-UA = "oops92o sector-rotation-tracker (oops92o@users.noreply.github.com)"
+# SEC는 요청자 이름·이메일을 요구해요. 저장소 비밀값 SEC_USER_AGENT 로만 받고, 로그·파일에 절대 남기지 않아요.
+UA = " ".join(os.environ.get("SEC_USER_AGENT", "").split())
 OUT = "sec.json"
 DAYS = 45
 NEW_DAYS = 3
@@ -63,7 +65,7 @@ def get(url):
                 return r.json()
             print(f"  {r.status_code} {url}")
         except Exception as e:
-            print(f"  오류 {url}: {e}")
+            print(f"  오류 {url}: {type(e).__name__}")
         time.sleep(2 * (attempt + 1))
     raise RuntimeError(f"받지 못함: {url}")
 
@@ -162,6 +164,11 @@ def fundamentals(facts):
 
 
 def main():
+    if not UA:
+        raise SystemExit("SEC_USER_AGENT 비밀값이 비어 있어요 (저장소 Settings → Secrets → Actions)")
+    if not UA.isascii() or "@" not in UA:
+        raise SystemExit("SEC_USER_AGENT 는 영문 이름과 이메일이어야 해요 (예: Hong Research 이메일)")
+    print("SEC_USER_AGENT 확인됨 (값은 표시하지 않아요)")
     today = datetime.now(timezone.utc).date()
     out = {"updated": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"), "days": DAYS,
            "new_days": NEW_DAYS, "tickers": [], "failed": []}
