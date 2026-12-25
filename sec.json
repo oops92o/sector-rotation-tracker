@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 23:34 UTC",
+ "updated": "2026-12-25 01:49 UTC",
  "days": 45,
  "new_days": 3,
  "tickers": [
@@ -18,33 +18,6 @@
      ],
      "desc": "",
      "url": "https://www.sec.gov/Archives/edgar/data/872912/000109991026000307/xslSCHEDULE_13G_X02/primary_doc.xml",
-     "new": false
-    },
-    {
-     "form": "10-Q",
-     "date": "2026-11-09",
-     "report": "2026-09-30",
-     "items": [],
-     "labels": [
-      "분기보고서"
-     ],
-     "desc": "10-Q",
-     "url": "https://www.sec.gov/Archives/edgar/data/872912/000162828026071915/dcth-20260930.htm",
-     "new": false
-    },
-    {
-     "form": "8-K",
-     "date": "2026-11-09",
-     "report": "2026-11-09",
-     "items": [
-      "2.02",
-      "9.01"
-     ],
-     "labels": [
-      "실적 발표"
-     ],
-     "desc": "8-K",
-     "url": "https://www.sec.gov/Archives/edgar/data/872912/000162828026071894/dcth-20261109.htm",
      "new": false
     }
    ],
@@ -179,33 +152,6 @@
      "desc": "8-K",
      "url": "https://www.sec.gov/Archives/edgar/data/1851003/000119312526485185/zeta-20261202.htm",
      "new": false
-    },
-    {
-     "form": "10-Q",
-     "date": "2026-11-09",
-     "report": "2026-09-30",
-     "items": [],
-     "labels": [
-      "분기보고서"
-     ],
-     "desc": "10-Q",
-     "url": "https://www.sec.gov/Archives/edgar/data/1851003/000119312526453696/zeta-20260930.htm",
-     "new": false
-    },
-    {
-     "form": "8-K",
-     "date": "2026-11-09",
-     "report": "2026-11-09",
-     "items": [
-      "2.02",
-      "9.01"
-     ],
-     "labels": [
-      "실적 발표"
-     ],
-     "desc": "8-K",
-     "url": "https://www.sec.gov/Archives/edgar/data/1851003/000119312526453558/zeta-20261109.htm",
-     "new": false
     }
    ],
    "form4_30d": 5,
@@ -300,21 +246,6 @@
      ],
      "desc": "FORM 10-Q FOR SEP 2026",
      "url": "https://www.sec.gov/Archives/edgar/data/1496443/000168316826008453/paysign_i10q-093026.htm",
-     "new": false
-    },
-    {
-     "form": "8-K",
-     "date": "2026-11-09",
-     "report": "2026-11-09",
-     "items": [
-      "2.02",
-      "9.01"
-     ],
-     "labels": [
-      "실적 발표"
-     ],
-     "desc": "CURRENT REPORT",
-     "url": "https://www.sec.gov/Archives/edgar/data/1496443/000168316826008440/paysign_8k.htm",
      "new": false
     }
    ],
