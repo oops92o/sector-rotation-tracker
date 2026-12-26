@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 23:34 UTC",
+ "updated": "2026-12-26 01:45 UTC",
  "days": 45,
  "new_days": 3,
  "tickers": [
@@ -234,18 +234,6 @@
      ],
      "desc": "",
      "url": "https://www.sec.gov/Archives/edgar/data/1496443/000179254926000034/xslSCHEDULE_13G_X02/primary_doc.xml",
-     "new": false
-    },
-    {
-     "form": "10-Q",
-     "date": "2026-11-10",
-     "report": "2026-09-30",
-     "items": [],
-     "labels": [
-      "분기보고서"
-     ],
-     "desc": "FORM 10-Q FOR SEP 2026",
-     "url": "https://www.sec.gov/Archives/edgar/data/1496443/000168316826008453/paysign_i10q-093026.htm",
      "new": false
     }
    ],
