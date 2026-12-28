@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26 11:00 UTC",
+ "updated": "2026-12-28 23:34 UTC",
  "days": 45,
  "new_days": 3,
  "tickers": [
@@ -7,20 +7,7 @@
    "ticker": "DCTH",
    "cik": "0000872912",
    "name": "DELCATH SYSTEMS, INC.",
-   "filings": [
-    {
-     "form": "SCHEDULE 13G/A",
-     "date": "2026-11-12",
-     "report": null,
-     "items": [],
-     "labels": [
-      "5% 이상 보유(단순 투자)"
-     ],
-     "desc": "",
-     "url": "https://www.sec.gov/Archives/edgar/data/872912/000109991026000307/xslSCHEDULE_13G_X02/primary_doc.xml",
-     "new": false
-    }
-   ],
+   "filings": [],
    "form4_30d": 0,
    "quarters": [
     {
@@ -154,7 +141,7 @@
      "new": false
     }
    ],
-   "form4_30d": 5,
+   "form4_30d": 1,
    "quarters": [
     {
      "end": "2026-09-30",
