@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 23:34 UTC",
+ "updated": "2026-12-31 01:56 UTC",
  "days": 45,
  "new_days": 3,
  "tickers": [
@@ -224,7 +224,7 @@
      "new": false
     }
    ],
-   "form4_30d": 4,
+   "form4_30d": 3,
    "quarters": [
     {
      "end": "2026-09-30",
