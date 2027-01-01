@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 03:51 UTC",
+ "updated": "2027-01-01 12:53 UTC",
  "days": 45,
  "new_days": 3,
  "tickers": [
@@ -86,8 +86,8 @@
      "labels": [
       "임직원 주식보상 등록"
      ],
-     "desc": "EX-FILING FEES",
-     "url": "https://www.sec.gov/Archives/edgar/data/1851003/000119312526494572/0001193125-26-494572-index.htm",
+     "desc": "S-8",
+     "url": "https://www.sec.gov/Archives/edgar/data/1851003/000119312526494572/zeta-20261211.htm",
      "new": false
     },
     {
@@ -98,8 +98,8 @@
      "labels": [
       "기존 주주 보유분 매각용 설명서"
      ],
-     "desc": "EX-FILING FEES",
-     "url": "https://www.sec.gov/Archives/edgar/data/1851003/000119312526494562/0001193125-26-494562-index.htm",
+     "desc": "424B7",
+     "url": "https://www.sec.gov/Archives/edgar/data/1851003/000119312526494562/zeta-20261211.htm",
      "new": false
     },
     {
